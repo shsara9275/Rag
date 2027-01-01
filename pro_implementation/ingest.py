@@ -12,7 +12,7 @@ from tenacity import retry, wait_exponential
 load_dotenv(override=True)
 groq_api_key = os.getenv("GROQ_API_KEY")
 
-MODEL = "openai/gpt-oss-120b"
+MODEL = "groq/openai/gpt-oss-120b"
 
 DB_NAME = str(Path(__file__).parent.parent / "preprocessed_db")
 collection_name = "docs"
